@@ -1,0 +1,58 @@
+# UAP - Git Ignore Rules
+
+# Installation lock file (created after setup)
+admin/.installed
+
+# Database configuration (contains sensitive credentials)
+admin/config/database.php
+
+# User uploaded files (if any in future)
+uploads/*
+!uploads/.htaccess
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+error_log
+debug.log
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+*.sql.zip
+
+# Temporary files
+tmp/*
+temp/*
+cache/*
+
+# Session files
+sessions/*
+
+# Composer (if used in future)
+vendor/
+composer.lock
+
+# Node modules (if used in future)
+node_modules/
+package-lock.json
+
+# Build files (if used in future)
+dist/
+build/
